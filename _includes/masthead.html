@@ -6,7 +6,11 @@
       <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
         <button aria-label="Open navigation menu" aria-expanded="false"><span class="navicon" aria-hidden="true"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item persist">
+            <a href="{{ base_path }}/" class="masthead__brand">
+              <img src="{{ base_path }}/images/cppl-official.svg" width="108" height="35" alt="{{ site.title | escape }}">
+            </a>
+          </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}

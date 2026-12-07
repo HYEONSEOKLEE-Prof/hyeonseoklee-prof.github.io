@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="35" viewBox="59 32 822 266" role="img">
+  <title>CPPL</title>
+  <g id="lettermark" transform="translate(75 50) scale(1.28)">
+    <g id="custom-C"><path d="M131 17 C105 0 64 1 39 23 C15 43 8 69 8 94 C8 144 43 178 92 178 C117 178 137 170 154 156 L136 130 C124 140 110 145 95 145 C65 145 45 124 45 94 C45 64 64 43 95 43 C111 43 124 48 136 58 L154 32 Z" fill="#102F3D" /></g>
+    <g id="physiology-P"><path d="M170 8 H241 C291 8 318 33 318 76 C318 120 288 144 241 144 H207 V175 H170 Z M207 40 V112 H237 C266 112 281 99 281 76 C281 53 267 40 237 40 Z" fill="#176B55" fill-rule="evenodd" /><path d="M214 103 C214 74 235 61 270 53 C260 81 246 101 214 103 Z" fill="#73AB64" /><path d="M216 104 Q237 85 259 67" fill="none" stroke="#176B55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+    <g id="phenomics-P"><path d="M332 8 H403 C453 8 480 33 480 76 C480 120 450 144 403 144 H369 V175 H332 Z M369 40 V112 H399 C428 112 443 99 443 76 C443 53 429 40 399 40 Z" fill="#102F3D" fill-rule="evenodd" /><rect x="380" y="53" width="17" height="17" rx="2" fill="#3B8792" /><rect x="402" y="53" width="17" height="17" rx="2" fill="#73AB64" /><rect x="380" y="75" width="17" height="17" rx="2" fill="#176B55" /><rect x="402" y="75" width="17" height="17" rx="2" fill="#C89B43" /></g>
+    <g id="custom-L"><path d="M496 8 H533 V140 H609 V175 H496 Z" fill="#102F3D" /></g>
+  </g>
+</svg>

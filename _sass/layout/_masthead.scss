@@ -65,3 +65,15 @@
     font-weight: 700;
   }
 }
+
+.greedy-nav .visible-links .masthead__brand {
+  padding: 0.25rem 0;
+
+  img {
+    display: block;
+    width: 108px;
+    height: 35px;
+    background: #fff;
+    border-radius: 5px;
+  }
+}
