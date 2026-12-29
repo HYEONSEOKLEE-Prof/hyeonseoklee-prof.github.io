@@ -13,7 +13,7 @@ author_profile: false
     <div class="cppl-profile-affiliation">Chungnam National University</div>
     <p>My research focuses on crop physiological ecology and climate-smart crop production, integrating physiological responses, phenomics, crop modeling, remote sensing, and stress-mitigation technologies.</p>
     <div class="cppl-profile-links">
-      <a href="mailto:hslee1029@cnu.ac.kr">Email</a>
+      <a href="mailto:hslee1029@cnu.ac.kr">hslee1029@cnu.ac.kr</a>
       <a href="https://scholar.google.com/citations?user=pU1OIOYAAAAJ&hl=ko">Google Scholar</a>
       <a href="https://orcid.org/0000-0001-9887-4096">ORCID</a>
     </div>
